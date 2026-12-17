@@ -8,14 +8,25 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <link rel="apple-touch-icon" href="icon.png">
   <title>Savibooth</title>
-  <meta http-equiv="refresh" content="0; url=https://script.google.com/macros/s/AKfycbyp05qy-MnnSEfmmQ3B47aWEY5c7RIwCAJ-qkBdBcWICmLs9lf04lH49mgWXnUvDj-e/exec">
   <style>
-    html, body { margin: 0; height: 100%; background: #f6f3f8; }
+    body { margin: 0; font-family: Arial, sans-serif; background: #f6f3f8; color: #261c2d;
+           display: flex; flex-direction: column; align-items: center; justify-content: center;
+           min-height: 100vh; text-align: center; padding: 20px; box-sizing: border-box; }
+    img { width: 96px; height: 96px; border-radius: 22px; margin-bottom: 16px; }
+    a { display: inline-block; margin-top: 16px; padding: 12px 22px; background: #5d3472;
+        color: #fff; border-radius: 9px; text-decoration: none; font-weight: bold; }
   </style>
 </head>
 <body>
+  <img src="icon.png" alt="Savibooth">
+  <h2>SAVIBOOTH</h2>
+  <p id="info">Tekan <b>Share → Add to Home Screen</b> untuk memasang aplikasi.</p>
+  <a href="https://script.google.com/macros/s/AKfycbyp05qy-MnnSEfmmQ3B47aWEY5c7RIwCAJ-qkBdBcWICmLs9lf04lH49mgWXnUvDj-e/exec">Buka Savibooth</a>
+
   <script>
-    window.location.replace("https://script.google.com/macros/s/AKfycbyp05qy-MnnSEfmmQ3B47aWEY5c7RIwCAJ-qkBdBcWICmLs9lf04lH49mgWXnUvDj-e/exec");
+    if (window.navigator.standalone === true) {
+      window.location.replace("https://script.google.com/macros/s/AKfycbyp05qy-MnnSEfmmQ3B47aWEY5c7RIwCAJ-qkBdBcWICmLs9lf04lH49mgWXnUvDj-e/exec");
+    }
   </script>
 </body>
 </html>
